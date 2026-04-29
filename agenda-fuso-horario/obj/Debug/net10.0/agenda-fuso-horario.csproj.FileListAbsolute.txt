@@ -1,0 +1,14 @@
+/home/neo/Documents/dev/agenda-fuso-horario/agenda-fuso-horario/bin/Debug/net10.0/agenda-fuso-horario
+/home/neo/Documents/dev/agenda-fuso-horario/agenda-fuso-horario/bin/Debug/net10.0/agenda-fuso-horario.deps.json
+/home/neo/Documents/dev/agenda-fuso-horario/agenda-fuso-horario/bin/Debug/net10.0/agenda-fuso-horario.runtimeconfig.json
+/home/neo/Documents/dev/agenda-fuso-horario/agenda-fuso-horario/bin/Debug/net10.0/agenda-fuso-horario.dll
+/home/neo/Documents/dev/agenda-fuso-horario/agenda-fuso-horario/bin/Debug/net10.0/agenda-fuso-horario.pdb
+/home/neo/Documents/dev/agenda-fuso-horario/agenda-fuso-horario/obj/Debug/net10.0/agenda-fuso-horario.GeneratedMSBuildEditorConfig.editorconfig
+/home/neo/Documents/dev/agenda-fuso-horario/agenda-fuso-horario/obj/Debug/net10.0/agenda-fuso-horario.AssemblyInfoInputs.cache
+/home/neo/Documents/dev/agenda-fuso-horario/agenda-fuso-horario/obj/Debug/net10.0/agenda-fuso-horario.AssemblyInfo.cs
+/home/neo/Documents/dev/agenda-fuso-horario/agenda-fuso-horario/obj/Debug/net10.0/agenda-fuso-horario.csproj.CoreCompileInputs.cache
+/home/neo/Documents/dev/agenda-fuso-horario/agenda-fuso-horario/obj/Debug/net10.0/agenda-fuso-horario.dll
+/home/neo/Documents/dev/agenda-fuso-horario/agenda-fuso-horario/obj/Debug/net10.0/refint/agenda-fuso-horario.dll
+/home/neo/Documents/dev/agenda-fuso-horario/agenda-fuso-horario/obj/Debug/net10.0/agenda-fuso-horario.pdb
+/home/neo/Documents/dev/agenda-fuso-horario/agenda-fuso-horario/obj/Debug/net10.0/agenda-fuso-horario.genruntimeconfig.cache
+/home/neo/Documents/dev/agenda-fuso-horario/agenda-fuso-horario/obj/Debug/net10.0/ref/agenda-fuso-horario.dll
